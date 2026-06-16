@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carian Pelajar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <h1>Carian Maklumat Pelajar</h1>
+    <nav>
+      <a href="index.html">Utama</a>
+      <a href="daftar.html">Daftar</a>
+      <a href="login.html">Log Masuk</a>
+      <a href="carian.html">Carian</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <div class="api-section">
+    <button onclick="dapatkanData()">Dapatkan Maklumat Pelajar</button>
+    <div id="status"></div>
+  </div>
+
+  <div id="senaraiPelajar" class="grid"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html> 

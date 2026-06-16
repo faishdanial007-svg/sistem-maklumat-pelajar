@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daftar Pelajar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <h1>Daftar Pelajar</h1>
+    <nav>
+      <a href="index.html">Utama</a>
+      <a href="daftar.html">Daftar</a>
+      <a href="login.html">Log Masuk</a>
+      <a href="carian.html">Carian</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <form id="daftarForm">
+    <label>Nama Penuh</label>
+    <input type="text" id="nama" placeholder="Masukkan nama penuh">
+
+    <label>Username</label>
+    <input type="text" id="username" placeholder="Masukkan username">
+
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Masukkan email">
+
+    <button type="submit">Daftar</button>
+  </form>
+
+  <div id="mesej"></div>
+</main>
+
+<script src="validation.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
